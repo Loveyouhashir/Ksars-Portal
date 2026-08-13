@@ -1,0 +1,31 @@
+{
+    "admin": {
+        "password": "12345",
+        "role": "admin",
+        "name": "Super Admin",
+        "permissions": [
+            "upload",
+            "export",
+            "add_missing",
+            "view_files"
+        ]
+    },
+    "user1": {
+        "password": "user123",
+        "role": "user",
+        "name": "Data Entry Staff",
+        "permissions": [
+            "upload",
+            "view_files"
+        ]
+    },
+    "hashir1": {
+        "password": "12345",
+        "role": "user",
+        "name": "1",
+        "permissions": [
+            "add_missing",
+            "view_files"
+        ]
+    }
+}
